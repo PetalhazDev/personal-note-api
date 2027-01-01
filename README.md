@@ -66,7 +66,7 @@ personal-notes-api/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+https://github.com/PetalhazDev/personal-note-api
 ```
 
 ### 2. Navigate into the project folder
