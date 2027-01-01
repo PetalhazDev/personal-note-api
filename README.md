@@ -252,4 +252,4 @@ This project demonstrates practical knowledge of:
 
 Backend Developer | Node.js | Express.js | MongoDB
 
-GitHub: YOUR_GITHUB_USERNAME
+GitHub: https://github.com/PetalhazDe
